@@ -100,19 +100,6 @@ class ArticleResource extends Resource
                             ->columnSpanFull(),
                     ]),
 
-                Section::make('Sumber Rujukan & Etika Medis (Wajib)')
-                    ->columnSpanFull()
-                    ->columns(2)
-                    ->schema([
-                        TextInput::make('source_name')
-                            ->label('Nama Sumber / Referensi Medis (mis. Kemenkes RI, IDAI, BKKBN)')
-                            ->required()
-                            ->maxLength(255),
-                        TextInput::make('source_url')
-                            ->label('URL Sumber Rujukan (Opsional)')
-                            ->url()
-                            ->maxLength(500),
-                    ]),
 
                 Section::make('Status Penerbitan & SEO')
                     ->columnSpanFull()
@@ -180,9 +167,7 @@ class ArticleResource extends Resource
                     ->dateTime('d M Y H:i')
                     ->sortable()
                     ->placeholder('-'),
-                TextColumn::make('source_name')
-                    ->label('Sumber')
-                    ->limit(25),
+
             ])
             ->filters([
                 SelectFilter::make('status')

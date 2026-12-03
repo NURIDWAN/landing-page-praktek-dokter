@@ -73,8 +73,6 @@
         </div>
 
 
-        <x-medical-disclaimer class="mt-6" />
-
         {{-- CTA Consult with Doctor --}}
         <div class="mt-8 flex flex-col items-start justify-between gap-4 rounded-3xl bg-[#0f4c3c] p-6 text-white sm:flex-row sm:items-center sm:p-8">
             <div>
