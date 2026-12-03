@@ -72,16 +72,6 @@
             {!! $article->body !!}
         </div>
 
-        {{-- Mandatory Reference / Source Box --}}
-        <div class="mt-10 rounded-2xl border border-[#176b55]/20 bg-[#eef6f3]/70 p-5 text-sm">
-            <p class="text-xs font-semibold uppercase tracking-wider text-[#0f4c3c]">Sumber Rujukan Medis</p>
-            <p class="mt-1.5 font-medium text-[#13221d]">
-                {{ $article->source_name }}
-                @if(! empty($article->source_url))
-                    — <a href="{{ $article->source_url }}" target="_blank" rel="noopener noreferrer" class="text-[#176b55] underline break-all">{{ $article->source_url }}</a>
-                @endif
-            </p>
-        </div>
 
         <x-medical-disclaimer class="mt-6" />
 

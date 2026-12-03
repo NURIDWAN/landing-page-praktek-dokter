@@ -107,8 +107,7 @@ class PracticeContentSeeder extends Seeder
                 'slug' => 'kapan-demam-anak-perlu-diperiksakan-ke-dokter',
                 'excerpt' => 'Panduan praktis bagi orang tua untuk mengenali demam yang masih bisa dipantau di rumah dan tanda bahaya yang membutuhkan pemeriksaan dokter segera.',
                 'body' => '<p>Demam sebenarnya merupakan respons alami tubuh anak ketika melawan infeksi virus maupun bakteri. Meski demikian, rasa khawatir orang tua sangat wajar muncul, terutama bila suhu naik pada malam hari.</p><h2>Langkah Pertama di Rumah</h2><ul><li>Pastikan anak cukup minum air putih, ASI, atau cairan rehidrasi agar terhindar dari dehidrasi.</li><li>Gunakan pakaian yang tipis dan nyaman, serta jaga sirkulasi udara kamar tetap sejuk.</li><li>Kompres hangat pada lipatan ketiak atau leher dapat membantu anak merasa lebih nyaman.</li></ul><h2>Tanda Bahaya yang Perlu Diwaspadai</h2><p>Segera bawa anak ke dokter atau IGD terdekat apabila demam disertai napas cepat atau sesak, anak tampak sangat lemas sulit dibangunkan, kejang, ruam merah yang tidak memudar saat ditekan, atau bayi berusia di bawah 3 bulan mengalami demam ≥ 38°C.</p>',
-                'source_name' => 'Ikatan Dokter Anak Indonesia (IDAI) & Kemenkes RI',
-                'source_url' => 'https://www.idai.or.id/artikel/klinik/keluhan-anak/penanganan-demam-pada-anak',
+
                 'status' => Article::STATUS_PUBLISHED,
                 'published_at' => now('Asia/Jakarta')->subDays(4),
                 'reviewed_at' => now('Asia/Jakarta')->subDays(4),
@@ -123,8 +122,7 @@ class PracticeContentSeeder extends Seeder
                 'slug' => 'mengenal-tekanan-darah-tinggi-dan-cara-mengontrolnya',
                 'excerpt' => 'Hipertensi sering berlangsung tanpa keluhan jelas. Ketahui angka tekanan darah normal dan langkah sederhana menjaga kestabilannya.',
                 'body' => '<p>Banyak pasien dewasa baru mengetahui tekanan darahnya tinggi saat menjalani pemeriksaan rutin. Kondisi ini dikenal sebagai <em>silent condition</em> karena kerap tidak memunculkan nyeri kepala atau keluhan spesifik di tahap awal.</p><h2>Batas Tekanan Darah yang Perlu Dipantau</h2><p>Secara umum, tekanan darah normal dewasa berada di bawah 120/80 mmHg. Bila hasil pengukuran berulang mencapai 140/90 mmHg atau lebih, dokter akan mengevaluasi faktor risiko serta rencana pemantauan berkala.</p><h2>Kebiasaan Harian Pendukung</h2><ul><li>Kurangi konsumsi garam berlebih, makanan olahan, dan gorengan.</li><li>Aktif bergerak minimal 30 menit sehari sebanyak 5 hari per minggu.</li><li>Konsumsi obat penurun tekanan darah sesuai anjuran dokter tanpa menghentikannya secara mendadak.</li></ul>',
-                'source_name' => 'Kementerian Kesehatan RI — Direktorat P2PTM',
-                'source_url' => 'https://p2ptm.kemkes.go.id/',
+
                 'status' => Article::STATUS_PUBLISHED,
                 'published_at' => now('Asia/Jakarta')->subDays(11),
                 'reviewed_at' => now('Asia/Jakarta')->subDays(11),
@@ -139,8 +137,7 @@ class PracticeContentSeeder extends Seeder
                 'slug' => 'memilih-metode-kb-yang-tepat-bersama-dokter',
                 'excerpt' => 'Setiap metode kontrasepsi memiliki karakteristik berbeda. Pertimbangkan riwayat kesehatan, rencana kehamilan, dan kenyamanan ibu sebelum memilih.',
                 'body' => '<p>Perencanaan kehamilan membantu menjaga kesehatan ibu dan tumbuh kembang anak secara optimal. Tidak ada satu metode KB yang otomatis paling cocok untuk semua orang karena kondisi tubuh dan kebutuhan setiap keluarga berbeda.</p><h2>Faktor yang Dinilai Saat Konsultasi</h2><ul><li>Apakah ibu sedang menyusui aktif atau memiliki riwayat tekanan darah tinggi.</li><li>Rencana jarak kehamilan berikutnya (jangka pendek atau jangka panjang).</li><li>Kenyamanan terhadap jadwal kontrol (pil harian, suntik 1 atau 3 bulan, atau metode jangka panjang).</li></ul><p>Melalui konseling langsung bersama dokter, pasangan dapat membandingkan manfaat serta potensi efek samping ringan seperti perubahan pola haid sehingga tidak merasa cemas di kemudian hari.</p>',
-                'source_name' => 'BKKBN & Pedoman Pelayanan Kontrasepsi Kemenkes RI',
-                'source_url' => 'https://www.bkkbn.go.id/',
+
                 'status' => Article::STATUS_PUBLISHED,
                 'published_at' => now('Asia/Jakarta')->subDays(18),
                 'reviewed_at' => now('Asia/Jakarta')->subDays(18),
@@ -155,8 +152,7 @@ class PracticeContentSeeder extends Seeder
                 'slug' => 'menjaga-kesehatan-perempuan-dan-pola-istirahat-harian',
                 'excerpt' => 'Aktivitas harian yang padat sering membuat perempuan menunda pemeriksaan kesehatan. Kenali sinyal tubuh dan langkah pencegahan dasar.',
                 'body' => '<p>Perempuan sering memprioritaskan kesehatan anak dan anggota keluarga lainnya sambil mengabaikan keluhan kelelahan berkepanjangan, anemia ringan, atau gangguan siklus menstruasi yang dialami sendiri.</p><h2>Kebiasaan Sehat yang Dapat Dimulai Minggu Ini</h2><ul><li>Penuhi asupan zat besi, protein, dan cairan cukup sepanjang hari.</li><li>Catat tanggal siklus haid setiap bulan agar perubahan pola lebih mudah dievaluasi saat berkonsultasi.</li><li>Segera periksakan bila mengalami keputihan berbau menyengat, nyeri panggul menetap, atau perdarahan di luar jadwal haid.</li></ul>',
-                'source_name' => 'Kementerian Kesehatan RI — Ayo Sehat',
-                'source_url' => 'https://ayosehat.kemkes.go.id/',
+
                 'status' => Article::STATUS_PUBLISHED,
                 'published_at' => now('Asia/Jakarta')->subDays(25),
                 'reviewed_at' => now('Asia/Jakarta')->subDays(25),
